@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio & Blog</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1><abbr title="HyperText Markup Language">My</abbr> Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- Theme Toggle -->
+    <div class="theme-container">
+      <input type="checkbox" id="theme-toggle" class="checkbox"/>
+      <label for="theme-toggle" class="checkbox-label">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+        <span class="ball"></span>
+      </label>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <article>
+      <p>Hello! I am <mark>Vignesh</mark>, a web developer passionate about building scalable apps.</p>
+      <p>I started coding in <time datetime="2020">2020</time>. I love <em>JavaScript</em>, <strong>React</strong>, and <u>Node.js</u>.</p>
+    </article>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <figure>
+      <img src="https://via.placeholder.com/200" alt="Project Screenshot">
+      <figcaption>Gallery Application <code>React.js</code></figcaption>
+    </figure>
+    <video controls width="300">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <p>HTML Mastery: <progress value="90" max="100"></progress></p>
+    <p>CSS Mastery: <meter value="8" min="0" max="10">8/10</meter></p>
+    <details>
+      <summary>More Skills</summary>
+      <p>JavaScript, React, Node.js, MongoDB</p>
+    </details>
+  </section>
+
+  <!-- BLOG -->
+  <section id="blog">
+    <h2>Blog</h2>
+    <article>
+      <h3>Why I Love Web Dev</h3>
+      <p><small>Published on <time datetime="2025-09-08">Sep 8, 2025</time></small></p>
+      <blockquote>“Code is like humor. When you have to explain it, it’s bad.”</blockquote>
+      <pre><code>function greet() {
+  console.log("Hello World");
+}</code></pre>
+    </article>
+    <aside>
+      <p>Tip: Learn <sup>fast</sup>, fail <sub>early</sub>, and iterate!</p>
+    </aside>
+  </section>
+
+  <!-- TABLE -->
+  <section>
+    <h2>My Schedule</h2>
+    <table>
+      <thead>
+        <tr><th>Day</th><th>Task</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Mon</td><td>Work on Portfolio</td></tr>
+        <tr><td>Tue</td><td>Client Meeting</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><td colspan="2">End of Schedule</td></tr>
+      </tfoot>
+    </table>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <label>Name: <input type="text" required></label><br/>
+      <label>Email: <input type="email" required></label><br/>
+      <label>Message: <textarea></textarea></label><br/>
+      <label>Choose Topic:
+        <select>
+          <option>General</option>
+          <option>Project</option>
+          <option>Collaboration</option>
+        </select>
+      </label><br/>
+      <label>Newsletter: <input type="checkbox"> Subscribe</label><br/>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <address>
+      Contact: <a href="mailto:test@example.com">test@example.com</a>
+    </address>
+    <p>© <time>2025</time> My Portfolio</p>
+  </footer>
+
+  <script src="theme.js"></script>
+</body>
+</html>

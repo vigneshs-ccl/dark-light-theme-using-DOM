@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./theme.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <title>Theme Application</title>
+  </head>
+  <body>
+    <header>
+      <h1><abbr title="HyperText Markup Language">My Portfolio</abbr></h1>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <!-- Theme Toggle -->
+      <div class="theme-container">
+        <input type="checkbox" id="theme-toggle" class="checkbox" />
+        <label for="theme-toggle" class="checkbox-label">
+          <i class="fas fa-moon"></i>
+          <i class="fas fa-sun"></i>
+          <span class="ball"></span>
+        </label>
+      </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <article>
+        <p>
+          Hello! I am <mark>Vignesh</mark>, a web developer passionate about
+          building scalable apps.
+        </p>
+        <p>
+          I started coding in <time datetime="2020">2020</time>. I love
+          <em>JavaScript</em>, <strong>React</strong>, and <u>Node.js</u>.
+        </p>
+      </article>
+    </section>
+
+    <!-- Project -->
+    <section id="projects">
+      <h2>project</h2>
+      <div class="project-container">
+        <figure>
+          <img
+            src="https://play-lh.googleusercontent.com/qjXTcCAhQxf2ifPgfsdooK74zjSZdegs5FrMhrG1zIyg9IL4RSmQG3jNfjkZ-MqFhUMX"
+            alt="Gallery application"
+            width="300"
+          />
+          <figcaption>
+            Gallery Application using <code>React.js</code>
+          </figcaption>
+        </figure>
+        <div class="video-section">
+          <iframe
+            width="400"
+            height="215"
+            src="https://www.youtube.com/embed/Vc6SFpPf-V4?si=M2U6GDwwOHjqfhzZ"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+          <figcaption>Resource Used to build this project</figcaption>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>skills</h2>
+      <p>HTML:<progress class="html" value="70" max="100"></progress></p>
+      <p>CSS:<progress class="css" value="60" max="100"></progress></p>
+      <p>
+        JavaScript:<meter class="js" value="5" max="10" min="0">8/10</meter>
+      </p>
+      <details>
+        <summary>More skills</summary>
+        <p>React,tailwindcss and nodejs</p>
+      </details>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog">
+      <h2>Blog</h2>
+      <article>
+        <h3>Why I Love Web Dev</h3>
+        <p>
+          <small
+            >Published on <time datetime="2025-09-08">Sep 8, 2025</time></small
+          >
+        </p>
+        <blockquote>
+          “First, solve the problem. Then, write the code”
+        </blockquote>
+        <pre><code>function greet() {
+  console.log("Hello World");
+}</code></pre>
+      </article>
+      <aside>
+        <p>Tip: Learn <sup>fast</sup>, fail <sub>early</sub>, and iterate!</p>
+      </aside>
+    </section>
+
+    <!-- TABLE -->
+    <section>
+      <h2>My Schedule</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Task</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mon</td>
+            <td>Learn html and css</td>
+          </tr>
+          <tr>
+            <td>Tue</td>
+            <td>Learn JavaScript</td>
+          </tr>
+          <tr>
+            <td>Wed</td>
+            <td>Learn React</td>
+          </tr>
+          <tr>
+            <td>Thu</td>
+            <td>Learn tailwindcss</td>
+          </tr>
+          <tr>
+            <td>Fri</td>
+            <td>Build Projects</td>
+          </tr>
+          <tr>
+            <td>sat</td>
+            <td>Learn angular</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2">End of Schedule</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form>
+        <div class="form-element">
+          <label>Name: </label><br />
+          <input type="text" required maxlength="30" />
+        </div>
+        <div class="form-element">
+          <label>Email: </label><br />
+          <input type="email" required />
+        </div>
+
+        <div class="form-element">
+          <label>Choose Topic: </label>
+          <br />
+          <select>
+            <option>General</option>
+            <option>Project</option>
+            <option>Collaboration</option>
+          </select>
+        </div>
+        <div class="form-element">
+          <label>Newsletter: <input type="checkbox" /> Subscribe</label><br />
+        </div>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <address>
+        Contact:
+        <a href="mailto:vigneshkumarb.sc2004@gmail.com"
+          >vigneshkumarb.sc2004@gmail.com</a
+        >
+      </address>
+      <p>© <time>2025</time> My Portfolio</p>
+    </footer>
+    <script src="./theme.js"></script>
+  </body>
+</html>
